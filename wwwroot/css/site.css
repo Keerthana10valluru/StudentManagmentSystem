@@ -1,0 +1,120 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+.dashboard-card {
+    transition: 0.3s;
+    border-radius: 15px;
+}
+
+    .dashboard-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 30px rgba(0,0,0,.2);
+    }
+
+.card {
+    border-radius: 15px;
+}
+
+.btn {
+    border-radius: 10px;
+}
+
+body {
+    background: #f4f7fb;
+}
+.navbar {
+    padding: 14px 0;
+}
+
+.navbar-brand {
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    transition: 0.3s;
+    border-radius: 8px;
+    padding: 8px 14px !important;
+}
+
+    .nav-link:hover {
+        background: white;
+        color: #0d6efd !important;
+    }
+
+footer {
+    margin-top: 80px;
+}
+.table {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+    .table thead th {
+        text-align: center;
+        vertical-align: middle;
+    }
+
+    .table td {
+        vertical-align: middle;
+    }
+
+    .table tbody tr:hover {
+        transform: scale(1.01);
+        transition: .2s;
+    }
+
+.btn-sm {
+    margin: 2px;
+}
+
+.card {
+    border: none;
+}
+.form-control {
+    border-radius: 10px;
+    padding: 10px;
+}
+
+    .form-control:focus {
+        box-shadow: 0 0 8px rgba(13,110,253,.25);
+    }
+
+.card-header {
+    border-radius: 15px 15px 0 0 !important;
+}
+
+label {
+    margin-bottom: 6px;
+}
+
+textarea {
+    resize: none;
+}

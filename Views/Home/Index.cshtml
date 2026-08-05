@@ -1,0 +1,97 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="container mt-5">
+
+    <div class="text-center mb-5">
+        <h1 class="display-3 fw-bold text-primary">
+            🎓 Student Management System
+        </h1>
+
+        <p class="lead text-muted">
+            Manage Student Records Easily and Efficiently
+        </p>
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card shadow border-0 text-center p-4 dashboard-card">
+                <div class="display-4">👨‍🎓</div>
+
+                <h5 class="mt-3">Total Students</h5>
+
+                <h2 class="text-success fw-bold">
+                    @ViewBag.TotalStudents
+                </h2>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow border-0 text-center p-4 dashboard-card">
+                <div class="display-4">📚</div>
+
+                <h5 class="mt-3">Courses</h5>
+
+                <h2 class="text-primary">
+                    Multiple
+                </h2>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow border-0 text-center p-4 dashboard-card">
+                <div class="display-4">⚡</div>
+
+                <h5 class="mt-3">System Status</h5>
+
+                <h2 class="text-success">
+                    Active
+                </h2>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="card shadow-lg border-0 mt-5">
+
+        <div class="card-header bg-primary text-white">
+            <h3 class="mb-0">✨ Features</h3>
+        </div>
+
+        <div class="card-body">
+
+            <div class="row">
+
+                <div class="col-md-6">
+                    <p>✅ Add New Student</p>
+                    <p>🔍 Search Student</p>
+                    <p>✏ Edit Student Details</p>
+                </div>
+
+                <div class="col-md-6">
+                    <p>👁 View Student Information</p>
+                    <p>🗑 Delete Student Record</p>
+                    <p>📊 Dashboard Statistics</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="text-center mt-5">
+
+        <a asp-controller="Students"
+           asp-action="Index"
+           class="btn btn-primary btn-lg px-5">
+
+            View Students →
+
+        </a>
+
+    </div>
+
+</div>
